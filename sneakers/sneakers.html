@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="./assets/bootstrap-5.2.3-dist/css/bootstrap.min.css">
+    <script src="./assets/bootstrap-5.2.3-dist/js/bootstrap.bundle.min.js"></script>
+    <title>Document</title>
+</head>
+<body>
+   <nav class="navbar navbar-expand-sm">
+  <div class="container-fluid">
+     <a class="navbar-brand" href="#"><img src="./assets/Images/images/logo.svg" width="120" alt=""></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#demo">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div  class="offcanvas offcanvas-start offcanvas-lg" id="demo">
+      <div class="offcanvas-header">
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="#">Collections</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Men</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Woman</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+      </ul>
+    </div>
+     <a href="#"><img class="cart" onclick="cartfunc()" src="./assets/Images/images/icon-cart.svg" alt=""></a>
+     <a href="#"><img class="profile" src="./assets/Images/images/image-avatar.png" alt="" width="45"></a>
+  </div>
+</nav>
+<!--end of navbar-->
+<!--cart-->
+<div class="cart-save">
+<span class="close cart-close" onclick="cartfunc()">&times;</span>
+
+  <h5>cart</h5>
+<div class="product">
+  <p id="cart-count"> your cart is empty</p>
+ 
+  <div id="cart-items"></div>
+</div>
+</div>
+<!--slider & calc-->
+<div class="container-fluid secondPart">
+  <div class="row">
+    <div class="col-md-6">
+      <div class="slider-container">
+        <div class="slider-main">
+            <img   class="slide" onclick="updateLightbox()" src="./assets/Images/images/image-product-1.jpg" width="100%" alt="slider1">
+            <img class="slide" onclick="updateLightbox()" src="./assets/Images/images/image-product-2.jpg" width="100%" alt="slider2">
+            <img class="slide" onclick="updateLightbox()" src="./assets/Images/images/image-product-3.jpg" width="100%" alt="slider3">
+            <img class="slide" onclick="updateLightbox()" src="./assets/Images/images/image-product-4.jpg" width="100%" alt="slider4">
+        </div>
+        <div class="thumbnail-row">
+              <img class="thumbnail" src="./assets/Images/images/image-product-1-thumbnail.jpg" alt="thumb1">
+              <img class="thumbnail" src="./assets/Images/images/image-product-2-thumbnail.jpg" alt="thumb2">
+              <img class="thumbnail" src="./assets/Images/images/image-product-3-thumbnail.jpg" alt="thumb3">
+              <img class="thumbnail" src="./assets/Images/images/image-product-4-thumbnail.jpg" alt="thumb4">
+        </div>
+        <div class="lightbox">
+          <div class="lightbox-main">
+             <img  class="lightbox-slide" src="./assets/Images/images/image-product-1.jpg" width="100%" alt="slider1">
+          </div>
+          <div class="lightbox-thumbnails">
+             <img class="lightbox-thumb" src="./assets/Images/images/image-product-1-thumbnail.jpg" alt="thumb1">
+              <img class="lightbox-thumb" src="./assets/Images/images/image-product-2-thumbnail.jpg" alt="thumb2">
+              <img class="lightbox-thumb" src="./assets/Images/images/image-product-3-thumbnail.jpg" alt="thumb3">
+              <img class="lightbox-thumb" src="./assets/Images/images/image-product-4-thumbnail.jpg" alt="thumb4">
+          </div>
+          <span class="close" onclick="closeBox()">&times;</span>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 firstCol">
+      <p class="text-secondary firstparagraph">SNEAKER COMPANY</p>
+      <h1 class="fallOffers">Fall Limited Edition Sneakers</h1>
+      <p class="text-secondary secondparagraph">These low-profile sneakers are your perfect casual wear companion.Featuring a durable rubber outer sole,they`ll withstand everything the weather can offer </p>
+     <div class="pricebadge clearfix">
+       <h3 class="text-dark thirdparagraph float-start">$125.00 <h5 class="badge bg-dark">50%</h5></h3>
+     </div>
+      <h6 class="text-secondary text-decoration-line-through price">$250.00</h6>
+   <div class="btn-group buttonGr">
+    <button type="button" class="minus btn  text-warning"><i class="fa fa-minus"></i></button>
+    <span class="mx-3 number">1</span>
+    <button type="button" class="plus btn  text-warning"><i class="fa fa-plus"></i></button>
+    </div>
+    <button type="button" class="add btn" ><i class="fa fa-shopping-cart" style="font-size:24px"></i>Add to card</button>
+  
+    </div>
+  </div>
+</div>
+    <script src="./assets/app.js"></script>
+</body>
+</html>

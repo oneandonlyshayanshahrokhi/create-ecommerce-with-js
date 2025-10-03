@@ -1,0 +1,323 @@
+
+body{
+height: 1050px;
+  font-family: "Kumbh Sans", sans-serif !important;
+
+}
+
+@font-face{
+  font-family: "Kumbh Sans";
+ src:url('./Kumbh_Sans/KumbhSans-VariableFont_YOPQ\,wght.ttf')format('truetype')
+}
+.navbar{
+padding: 28px !important;
+
+
+}
+.container{
+margin-left: 102px !important;
+}
+
+.navbar-nav{
+    margin-left: 1rem;
+    
+
+}
+
+.nav-link{
+    margin-left: 12px;
+    font-size: 15px !important;
+    font-weight: 500 !important;
+        transition-duration: 200ms !important;
+     
+
+}
+
+.nav-item:hover .nav-link{
+
+    font-weight: 600 !important;
+    border-bottom: 3px solid hsl(26, 100%, 55%);
+}
+
+
+
+
+.navbar-toggler-icon{
+    font-size: 10px;
+}
+
+.container{
+    position: relative;
+}
+
+.profile{
+position: absolute;
+top: 10%;
+right: 10%;
+}
+
+.cart{
+    position: absolute;
+top: 20%;
+right: 15%;
+}
+/*end of menu*/
+/*start of slider*/
+.slider-main{
+    display: flex;
+}
+
+.slide{
+        border-radius: 25px;
+
+    display: none;
+}
+
+.slide:first-child{
+    display: block;
+}
+
+.thumbnail-row{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+.thumbnail{
+    width: 120px;
+    height: 120px;
+    border-radius: 5px;
+    margin-right: 0;
+    cursor: pointer;
+}
+
+.thumbnail.active{
+    border: 2px solid hsl(26, 100%, 55%) !important;
+    opacity: 0.7 !important;
+}
+
+.secondPart{
+    margin-top: 5rem;
+}
+
+.firstCol{
+    margin-top: 100px !important;
+}
+
+.firstCol .firstparagraph{
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.fallOffers{
+    font-size: 50px;
+    font-weight: 600;
+}
+
+.secondparagraph{
+  max-width: 400px;
+  font-weight: 500;
+  font-size: 16px;
+  margin-top: 25px;
+}
+.thirdparagraph{
+   font-weight: 600; 
+   
+}
+
+.badge{
+    margin-left: 2%;
+    margin-top: 1%;
+}
+
+
+
+
+.add{
+   align-items: center;
+    margin-left: 1rem;
+    width: 40%;
+    height: 3rem;
+    border-radius: 10px;
+    background-color: hsl(26, 100%, 55%) !important;
+    border: none;
+    transition-duration: 200ms;
+    margin-top: 100px;
+}.plus,.minus{
+    border: none;
+    width: 10%;
+    height: 3rem;
+    border-radius: 15%;
+    background-color: hsl(223, 64%, 98%) !important;
+}
+
+.add:hover{
+    background-color: rgb(255, 160, 122) !important;
+}
+
+.add i{
+    margin-right: 5%;
+}
+
+.buttonGr{
+    margin-top: 100px;
+}
+
+/*lightbox*/
+
+.lightbox{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+    background-color: rgba(0,0,8,0.5);
+
+}
+
+.lightbox-main{
+    display: flex;
+   width: 100%;
+    height: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+.lightbox-slide{
+    width: 50%;
+    height: 50%;
+    border-radius: 10px;   
+}
+
+.lightbox-thumbnails{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 350px;
+}
+
+.lightbox-thumb{
+    width: 80px;
+    height: 80px;
+    margin-left: 50px;
+    border-radius: 10px;
+}
+
+.lightbox-thumb.active{
+     border: 2px solid hsl(26, 100%, 55%) !important;
+     opacity: 1;
+}
+.close{
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    color: white;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.cart-save{
+    display: none;
+    position: fixed;
+    top: 75px;
+    right: 45px;
+    width: 300px;
+    height: 300px;
+    background-color: white;
+    box-shadow: 10px 5px 10px 5px rgba(15, 13, 13,0.3);
+    z-index: 1003;
+   border-radius: 15px;
+}
+
+.cart-save h5{
+    border-bottom: 1px solid black;
+
+}
+
+.product{
+    position: relative;
+}
+.product p{
+    position: absolute;
+    top: 120px;
+    left: 80px;
+}
+
+.cart-item{
+    position: relative;
+}
+.check{
+position: absolute;
+top: 150px;
+left: 15px;
+width: 90%;
+height: 50px;
+border: none;
+background-color: hsl(26, 100%, 55%) !important;
+border-radius: 10px;
+font-weight: 700;
+
+}
+.cart-close{
+    color: black;
+}
+
+/*end of lightbox*/
+
+@media only screen and (max-width:768px){
+    .container{
+        position: relative;
+}.navbar-toggler{  
+   order:-1;
+
+
+}.fallOffers{
+   font-size: 35px;
+}.profile{
+    position: absolute;
+    right: 5%;
+    
+}.navbar-brand img{
+    position: absolute;
+    top: 2rem;
+    left: 6rem;
+
+}.btn-group{
+    width: 100%;
+}.add{
+    margin-left: 0;
+    margin-top: 1rem;
+    width: 100%;
+}.thumbnail{
+    display: none;
+}.slide{
+    width: 100%;
+}.firstCol{
+    margin-top: 0 !important;
+}.buttonGr{
+    margin-top: 0;
+}.lightbox{
+    display: none;
+}.navbar-nav{
+    margin-left: 25%;
+}.cart {
+    margin-right: 5%;
+}
+}
+
+@media only screen and (min-width:768px) and (max-width:1024px){
+.thumbnail{
+    display: block;
+    width: 75px;
+    height: 75px;
+}.buttonGr,.add{
+    margin-top: 0;
+}.cart{
+    margin-right: 5%;
+}
+}
