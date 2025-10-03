@@ -1,2 +1,2 @@
 # create ecommerce with js
-i made a responsive  almost simple ecommerce  with bootstrap and js who has a light box and slider !!
+I built a fairly easy responsive e-commerce website with JavaScript and Bootstrap!
